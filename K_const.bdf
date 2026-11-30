@@ -1,0 +1,350 @@
+/*
+WARNING: Do NOT edit the input and output ports in this file in a text
+editor if you plan to continue editing the block that represents it in
+the Block Editor! File corruption is VERY likely to occur.
+*/
+/*
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+*/
+(header "graphic" (version "1.4"))
+(pin
+	(output)
+	(rect 632 232 808 248)
+	(text "OUTPUT" (rect 1 0 39 10)(font "Arial" (font_size 6)))
+	(text "Y[15..0]" (rect 90 0 130 12)(font "Arial" ))
+	(pt 0 8)
+	(drawing
+		(line (pt 0 8)(pt 52 8))
+		(line (pt 52 4)(pt 78 4))
+		(line (pt 52 12)(pt 78 12))
+		(line (pt 52 12)(pt 52 4))
+		(line (pt 78 4)(pt 82 8))
+		(line (pt 82 8)(pt 78 12))
+		(line (pt 78 12)(pt 82 8))
+	)
+)
+(symbol
+	(rect 208 72 240 88)
+	(text "VCC" (rect 7 0 27 10)(font "Arial" (font_size 6)))
+	(text "inst" (rect 3 5 20 17)(font "Arial" )(invisible))
+	(port
+		(pt 16 16)
+		(output)
+		(text "1" (rect 19 7 24 19)(font "Courier New" (bold))(invisible))
+		(text "1" (rect 19 7 24 19)(font "Courier New" (bold))(invisible))
+		(line (pt 16 16)(pt 16 8))
+	)
+	(drawing
+		(line (pt 8 8)(pt 24 8))
+	)
+)
+(symbol
+	(rect 208 152 240 184)
+	(text "GND" (rect 8 16 29 26)(font "Arial" (font_size 6)))
+	(text "inst1" (rect 3 21 26 33)(font "Arial" )(invisible))
+	(port
+		(pt 16 0)
+		(output)
+		(text "1" (rect 18 0 23 12)(font "Courier New" (bold))(invisible))
+		(text "1" (rect 18 0 23 12)(font "Courier New" (bold))(invisible))
+		(line (pt 16 8)(pt 16 0))
+	)
+	(drawing
+		(line (pt 8 8)(pt 16 16))
+		(line (pt 16 16)(pt 24 8))
+		(line (pt 8 8)(pt 24 8))
+	)
+)
+(connector
+	(pt 224 88)
+	(pt 224 112)
+)
+(connector
+	(pt 224 152)
+	(pt 224 128)
+)
+(connector
+	(pt 224 240)
+	(pt 256 240)
+	(bus)
+)
+(connector
+	(pt 224 128)
+	(pt 256 128)
+)
+(connector
+	(pt 256 240)
+	(pt 272 240)
+	(bus)
+)
+(connector
+	(pt 256 128)
+	(pt 272 128)
+)
+(connector
+	(pt 272 240)
+	(pt 288 240)
+	(bus)
+)
+(connector
+	(pt 272 128)
+	(pt 288 128)
+)
+(connector
+	(text "Y15" (rect 240 207 252 227)(font "Arial" )(vertical))
+	(pt 256 240)
+	(pt 256 128)
+)
+(connector
+	(text "Y14" (rect 256 207 268 227)(font "Arial" )(vertical))
+	(pt 272 128)
+	(pt 272 240)
+)
+(connector
+	(text "Y13" (rect 272 207 284 227)(font "Arial" )(vertical))
+	(pt 288 240)
+	(pt 288 128)
+)
+(connector
+	(pt 288 240)
+	(pt 304 240)
+	(bus)
+)
+(connector
+	(pt 224 112)
+	(pt 304 112)
+)
+(connector
+	(pt 304 240)
+	(pt 320 240)
+	(bus)
+)
+(connector
+	(pt 288 128)
+	(pt 320 128)
+)
+(connector
+	(pt 320 240)
+	(pt 336 240)
+	(bus)
+)
+(connector
+	(pt 320 128)
+	(pt 336 128)
+)
+(connector
+	(pt 336 240)
+	(pt 352 240)
+	(bus)
+)
+(connector
+	(pt 304 112)
+	(pt 352 112)
+)
+(connector
+	(pt 352 240)
+	(pt 368 240)
+	(bus)
+)
+(connector
+	(pt 352 112)
+	(pt 368 112)
+)
+(connector
+	(pt 368 240)
+	(pt 384 240)
+	(bus)
+)
+(connector
+	(pt 336 128)
+	(pt 384 128)
+)
+(connector
+	(pt 384 240)
+	(pt 400 240)
+	(bus)
+)
+(connector
+	(pt 368 112)
+	(pt 400 112)
+)
+(connector
+	(pt 400 240)
+	(pt 416 240)
+	(bus)
+)
+(connector
+	(pt 400 112)
+	(pt 416 112)
+)
+(connector
+	(pt 416 240)
+	(pt 432 240)
+	(bus)
+)
+(connector
+	(pt 384 128)
+	(pt 432 128)
+)
+(connector
+	(pt 432 128)
+	(pt 624 128)
+)
+(connector
+	(pt 432 240)
+	(pt 448 240)
+	(bus)
+)
+(connector
+	(pt 416 112)
+	(pt 448 112)
+)
+(connector
+	(pt 448 112)
+	(pt 624 112)
+)
+(connector
+	(pt 448 184)
+	(pt 448 112)
+)
+(connector
+	(pt 448 240)
+	(pt 464 240)
+	(bus)
+)
+(connector
+	(pt 448 184)
+	(pt 464 184)
+)
+(connector
+	(pt 464 240)
+	(pt 480 240)
+	(bus)
+)
+(connector
+	(pt 464 184)
+	(pt 480 184)
+)
+(connector
+	(pt 480 184)
+	(pt 496 184)
+)
+(connector
+	(pt 480 240)
+	(pt 496 240)
+	(bus)
+)
+(connector
+	(pt 496 240)
+	(pt 632 240)
+	(bus)
+)
+(connector
+	(text "Y12" (rect 288 207 300 227)(font "Arial" )(vertical))
+	(pt 304 240)
+	(pt 304 112)
+)
+(connector
+	(text "Y11" (rect 304 207 316 227)(font "Arial" )(vertical))
+	(pt 320 240)
+	(pt 320 128)
+)
+(connector
+	(text "Y10" (rect 320 207 332 227)(font "Arial" )(vertical))
+	(pt 336 240)
+	(pt 336 128)
+)
+(connector
+	(text "Y9" (rect 336 212 348 226)(font "Arial" )(vertical))
+	(pt 352 240)
+	(pt 352 112)
+)
+(connector
+	(text "Y8" (rect 352 212 364 226)(font "Arial" )(vertical))
+	(pt 368 240)
+	(pt 368 112)
+)
+(connector
+	(text "Y7" (rect 368 212 380 226)(font "Arial" )(vertical))
+	(pt 384 240)
+	(pt 384 128)
+)
+(connector
+	(text "Y6" (rect 384 212 396 226)(font "Arial" )(vertical))
+	(pt 400 240)
+	(pt 400 112)
+)
+(connector
+	(text "Y5" (rect 400 212 412 226)(font "Arial" )(vertical))
+	(pt 416 240)
+	(pt 416 112)
+)
+(connector
+	(text "Y4" (rect 416 212 428 226)(font "Arial" )(vertical))
+	(pt 432 240)
+	(pt 432 128)
+)
+(connector
+	(text "Y3" (rect 432 212 444 226)(font "Arial" )(vertical))
+	(pt 448 240)
+	(pt 448 184)
+)
+(connector
+	(text "Y2" (rect 448 212 460 226)(font "Arial" )(vertical))
+	(pt 464 184)
+	(pt 464 240)
+)
+(connector
+	(text "Y1" (rect 464 212 476 226)(font "Arial" )(vertical))
+	(pt 480 184)
+	(pt 480 240)
+)
+(connector
+	(text "Y0" (rect 480 212 492 226)(font "Arial" )(vertical))
+	(pt 496 184)
+	(pt 496 240)
+)
+(junction (pt 256 240))
+(junction (pt 256 128))
+(junction (pt 272 240))
+(junction (pt 272 128))
+(junction (pt 288 240))
+(junction (pt 288 128))
+(junction (pt 304 240))
+(junction (pt 304 112))
+(junction (pt 320 240))
+(junction (pt 320 128))
+(junction (pt 336 240))
+(junction (pt 336 128))
+(junction (pt 352 240))
+(junction (pt 352 112))
+(junction (pt 368 240))
+(junction (pt 368 112))
+(junction (pt 384 240))
+(junction (pt 384 128))
+(junction (pt 400 240))
+(junction (pt 400 112))
+(junction (pt 416 240))
+(junction (pt 416 112))
+(junction (pt 432 240))
+(junction (pt 432 128))
+(junction (pt 448 240))
+(junction (pt 448 112))
+(junction (pt 448 184))
+(junction (pt 464 240))
+(junction (pt 464 184))
+(junction (pt 480 240))
+(junction (pt 480 184))
+(junction (pt 496 240))
